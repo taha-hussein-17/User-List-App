@@ -1,50 +1,43 @@
-# Welcome to your Expo app 👋
+الهدف من المشروع
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+طريقة التشغيل على أي جهاز
 
-## Get started
+المتطلبات (Node, npm, Expo Go)
 
-1. Install dependencies
+خطوات التشغيل:
 
-   ```bash
-   npm install
-   ```
+md
+Copy
+Edit
+# React Native User List App
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+## Installation
 ```bash
-npm run reset-project
-```
+npm install
+Run
+bash
+Copy
+Edit
+npx expo start
+Features
+Redux for state management
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Offline caching with AsyncStorage
 
-## Learn more
+FlatList optimization
 
-To learn more about developing your project with Expo, look at the following resources:
+Gradient background
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+yaml
+Copy
+Edit
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 3️⃣ نمسح أي كاش أو ملفات غير ضرورية
+قبل الرفع:
+```bash
+rm -rf node_modules
+rm -rf .expo
+وهنسيب المستخدم يعمل npm install بنفسه.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
